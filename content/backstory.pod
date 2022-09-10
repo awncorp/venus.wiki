@@ -115,7 +115,7 @@ providing predictability across things.
 In December of 2014, Data-Object was born. Data object, as the name suggests,
 was strictly about providing data objects for native Perl data types and
 allowing opt-in method chaining without the autobox pragma, thus solving the
-Bubblegum always-on autoboxing problem. Additionally, this project was design
+Bubblegum always-on autoboxing problem. Additionally, this project was designed
 to be highly modular and "opt-in-able" and was distributed as a suite of
 distributions. The project saw continued development until around April of
 2020.
@@ -123,14 +123,14 @@ distributions. The project saw continued development until around April of
 While Data-Object felt like an impressive feat, with a modular architecture I
 was particularly impressed with, the experience of using Data-Object
 distributions felt disjointed and unintuitive and I knew then that what I
-really wanted was a Data-Object inspired standard library. In January of 2022,
+really wanted was a Data-Object-inspired standard library. In January of 2022,
 Venus version 0.01 was uploaded to the CPAN.
 
 Again, originally Venus was based on the Moo object system but has since been
 refactored to use it's own "progressive" object system referred to as the Mars
 architecture. One of Venus' guiding ideals is that everything is opt-in. You
 can use all of it, some of it, or none of it. Obviously, for the purpose of
-this explanation using none of it is uninteresting so let me show you how to
+this explanation using none of it is uninteresting so let me show you how you
 could opt into some of it and/or all of it.
 
 =cut

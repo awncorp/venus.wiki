@@ -23,10 +23,10 @@ OO Standard Library for Perl 5
 =head1 DESCRIPTION
 
 Unlike Ruby, Python, JavaScript, and other languages, in Perl most things are
-B<not> objects despite that fact that Perl is supports object-orientation.
-Couple this with the fact that Perl has a small function-based standard library
-and you have a recipe for re-inventing the wheel, even for simple tasks, every
-time you work on a new project.
+B<not> objects despite that fact that Perl supports object-orientation.  Couple
+this with the fact that Perl has a small function-based standard library and
+you have a recipe for re-inventing the wheel, even for simple tasks, every time
+you work on a new project.
 
 The Venus project was designed to provide a pure Perl non-core object-oriented
 standard library for Perl 5. At a high-level the idea is to provide an
@@ -163,7 +163,7 @@ B<example 1>
 
 =item autoboxing
 
-This library provides opt-in pure Perl autoboxing allowing you to chain methods
+This library provides opt-in pure Perl autoboxing allowing you to chain method
 calls across objects and values.
 
 B<example 1>
@@ -208,7 +208,7 @@ B<example 1>
 =item reflection
 
 This library provides a package reflection class, L<Venus::Space>, which can be
-used to introspect package namespaces and erform meta-programming.
+used to introspect package namespaces and perform metaprogramming.
 
 B<example 1>
 
@@ -295,7 +295,7 @@ B<example 4>
 
 =item composable
 
-This library provides a library of composable roles which can be used to extend
+This library provides a suite of composable roles which can be used to extend
 core behaviors to custom objects.
 
 B<example 1>
